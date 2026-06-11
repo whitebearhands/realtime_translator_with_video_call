@@ -1,0 +1,15 @@
+# Secrets
+**/.env
+
+# Node
+token-server/node_modules/
+
+# Python
+agent/.venv/
+agent/__pycache__/
+**/*.pyc
+
+# Flutter
+client/build/
+client/.dart_tool/
+client/.flutter-plugins-list
